@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Babylon Archive</title>
+<meta name="description" content="Contact Babylon Archive.">
+<meta name="theme-color" content="#07122b">
+<link rel="icon" type="image/png" href="images/ic.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>
+(function(){var d=document.documentElement,l,t;try{l=localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}
+if(l==='ar'){d.lang='ar';d.dir='rtl'}
+d.setAttribute('data-theme',t||(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));})();
+</script>
+</head>
+<body data-title-en="Contact — Babylon Archive" data-title-ar="تواصل — أرشيف بابل">
+<a class="skip" href="#main"><span class="en">Skip to content</span><span class="ar">تخطَّ إلى المحتوى</span></a>
+<div id="progress"></div>
+<header class="site-header">
+ <div class="nav">
+  <a class="brand" href="index.html"><img src="images/ic.png" alt="">BABYLON ARCHIVE</a>
+  <nav aria-label="Main"><ul class="menu">
+   <li><a href="index.html"><span class="en">Home</span><span class="ar">الرئيسية</span></a></li>
+   <li><a href="index.html#discover"><span class="en">Discover</span><span class="ar">اكتشف</span></a></li>
+   <li><a href="index.html#timeline"><span class="en">Timeline</span><span class="ar">الخط الزمني</span></a></li>
+   <li><a href="index.html#gallery"><span class="en">Gallery</span><span class="ar">المعرض</span></a></li>
+   <li><a href="index.html#quiz"><span class="en">Quiz</span><span class="ar">اختبار</span></a></li>
+   <li><a href="about.html"><span class="en">About</span><span class="ar">عن المشروع</span></a></li>
+   <li><a href="contact.html" class="active"><span class="en">Contact</span><span class="ar">تواصل</span></a></li>
+  </ul></nav>
+  <div class="tools">
+   <button class="icon-btn" id="langBtn" type="button" aria-label="Change language">عربي</button>
+   <button class="icon-btn" id="themeBtn" type="button" aria-label="Change theme">🌙</button>
+   <button class="icon-btn" id="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+ </div>
+</header>
+
+<main id="main">
+<section class="hero page-hero" style="--img:url(images/7.jpg)"><div class="wrap">
+ <span class="eyebrow"><span class="en">Contact</span><span class="ar">تواصل</span></span><h1><span class="en">Contact Us</span><span class="ar">تواصل معنا</span></h1>
+ <p class="lead"><span class="en">Have a question about Babylonian history? We would love to hear from you.</span><span class="ar">عندك سؤال عن تاريخ بابل؟ يسعدنا أن نسمع منك.</span></p></div></section>
+
+<section><div class="wrap contact-grid">
+ <div class="info">
+  <article class="card reveal"><div class="ico" aria-hidden="true">📍</div><h3><span class="en">Location</span><span class="ar">الموقع</span></h3><p><span class="en">Babylon, Babil Governorate, Iraq</span><span class="ar">بابل، محافظة بابل، العراق</span></p></article>
+  <article class="card reveal"><div class="ico" aria-hidden="true">✉️</div><h3><span class="en">Email</span><span class="ar">البريد الإلكتروني</span></h3><p dir="ltr" style="text-align:start">info@babylonarchive.example</p></article>
+  <article class="card reveal"><div class="ico" aria-hidden="true">💬</div><h3><span class="en">Ask us anything</span><span class="ar">اسألنا أي شيء</span></h3><p><span class="en">Questions about history, monuments or this project are always welcome.</span><span class="ar">الأسئلة عن التاريخ أو المعالم أو هذا المشروع مرحّب بها دائماً.</span></p></article>
+ </div>
+ <form id="contactForm" class="reveal">
+  <div class="field"><label for="name"><span class="en">Your Name</span><span class="ar">الاسم</span></label><input type="text" id="name" name="name" data-ph-en="Full name" data-ph-ar="الاسم الكامل" placeholder="Full name" data-req autocomplete="name"><span class="err" aria-live="polite"></span></div>
+  <div class="field"><label for="email"><span class="en">Your Email</span><span class="ar">البريد الإلكتروني</span></label><input type="email" id="email" name="email" data-ph-en="you@example.com" data-ph-ar="you@example.com" placeholder="you@example.com" data-req autocomplete="email"><span class="err" aria-live="polite"></span></div>
+  <div class="field"><label for="subject"><span class="en">Subject</span><span class="ar">الموضوع</span></label><input type="text" id="subject" name="subject" data-ph-en="What is it about?" data-ph-ar="ما موضوع رسالتك؟" placeholder="What is it about?" data-req><span class="err" aria-live="polite"></span></div>
+  <div class="field"><label for="phone"><span class="en">Phone Number</span><span class="ar">رقم الهاتف</span><span class="en"> (optional)</span><span class="ar"> (اختياري)</span></label><input type="tel" id="phone" name="phone" data-ph-en="+964 ..." data-ph-ar="+964 ..." placeholder="+964 ..." autocomplete="tel"><span class="err" aria-live="polite"></span></div>
+  <div class="field"><label for="message"><span class="en">Your Message</span><span class="ar">رسالتك</span></label><textarea id="message" name="message" data-ph-en="Write your message here" data-ph-ar="اكتب رسالتك هنا" placeholder="Write your message here" data-req></textarea><span class="err" aria-live="polite"></span></div>
+  <button class="btn btn-gold" type="submit"><span class="en">Send Message</span><span class="ar">إرسال الرسالة</span></button>
+  <p id="formMessage" role="status" aria-live="polite"></p>
+ </form>
+</div></section>
+</main>
+<footer>
+ <div class="wrap">
+  <a class="brand" href="index.html">BABYLON ARCHIVE</a>
+  <nav aria-label="Footer">
+   <a href="index.html"><span class="en">Home</span><span class="ar">الرئيسية</span></a><a href="about.html"><span class="en">About</span><span class="ar">عن المشروع</span></a><a href="contact.html"><span class="en">Contact</span><span class="ar">تواصل</span></a>
+  </nav>
+  <p class="motto"><span class="en">Explore History. Preserve Heritage.</span><span class="ar">اكتشف التاريخ. احفظ الإرث.</span></p>
+  <p class="motto">بابل... إرث حضارة لا يُنسى</p>
+  <small>Babylon Archive © 2026</small>
+ </div>
+</footer>
+<button id="toTop" type="button" aria-label="Back to top">↑</button>
+<script src="js/script.js"></script>
+</body>
+</html>
